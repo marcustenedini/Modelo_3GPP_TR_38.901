@@ -1,0 +1,6 @@
+# data outputs
+resultados/
+resultados_18_casos/
+
+# python cache
+__pycache__/
